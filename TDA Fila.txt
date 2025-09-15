@@ -1,0 +1,23 @@
+import java.util.LinkedList;
+import java.util.Queue;
+
+public class ColaImpresion {
+    public static void main(String[] args) {
+        Queue<String> cola = new LinkedList<>();
+
+        cola.add("Documento 1");
+        cola.add("Documento 2");
+        cola.add("Documento 3");
+        System.out.println("Estado de la cola después de agregar 3 documentos:");
+        System.out.println(cola);
+
+        String atendido = cola.poll();
+        System.out.println("\nSe atendió: " + atendido);
+        System.out.println("Estado de la cola después de atender el primero:");
+        System.out.println(cola);
+
+        cola.add("Documento 4");
+        System.out.println("\nEstado de la cola después de agregar otro documento:");
+        System.out.println(cola);
+    }
+}
